@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Destination C1 — Review 1: Units 1 and 2</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:"Segoe UI",Arial,sans-serif;background:#eef6ee;color:#17301b;font-size:23px;line-height:1.55}
+.hero{background:linear-gradient(135deg,#0b6e2f,#19a24b);color:#fff;padding:36px 20px}
+.hero-in{max-width:1180px;margin:auto;display:flex;gap:26px;align-items:center;flex-wrap:wrap}
+.unit{font-size:64px;font-weight:900;background:#fff;color:#0b6e2f;border-radius:18px;padding:6px 24px}
+h1{font-size:58px;margin:0;line-height:1.05}.sub{font-size:31px;font-weight:700;margin:8px 0 2px}.meta{opacity:.94;margin:2px 0;font-size:22px}
+.toc{position:sticky;top:0;z-index:50;background:#0b6e2f;padding:10px;display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+.toc a{color:#fff;text-decoration:none;background:rgba(255,255,255,.16);padding:7px 16px;border-radius:999px;font-weight:700;font-size:19px}
+main{max-width:1180px;margin:auto;padding:18px}
+.section{background:#fff;border-radius:18px;padding:26px 30px;margin:14px 0 30px;box-shadow:0 4px 18px rgba(0,0,0,.08)}
+h2{color:#0b6e2f;font-size:38px;margin:4px 0 12px}h2 small{font-size:22px;color:#5a7a5f}
+.tletter{background:#19a24b;color:#fff;border-radius:8px;padding:2px 14px;margin-right:8px}
+.instr{font-weight:800;color:#0b6e2f;font-size:25px;background:#eaf7ec;border-left:6px solid #19a24b;border-radius:10px;padding:12px 18px}
+.kw{color:#c0392b;font-weight:900;letter-spacing:.5px}
+.q{margin:20px 0}.q p{margin:6px 0}
+.qnum{display:inline-block;background:#0b6e2f;color:#fff;font-weight:900;border-radius:50%;width:38px;height:38px;line-height:38px;text-align:center;font-size:20px;margin-right:8px;vertical-align:middle}
+.passage{background:#fbfdf7;border:2px solid #bfe3c8;border-radius:14px;padding:18px 24px;margin:16px 0;font-size:24px}
+.passage h3{text-align:center;color:#0b6e2f;font-size:30px;margin:6px}
+.gap{font-size:23px;padding:5px 12px;border:2px solid #19a24b;border-radius:8px;min-width:220px;max-width:100%;background:#fffef5;font-family:inherit}
+.gap.wide{min-width:min(560px,100%)}
+.cap{color:#c0392b;font-weight:900;font-size:21px;white-space:nowrap}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:10px 0 0 46px}
+@media(max-width:720px){.opts{grid-template-columns:1fr}h1{font-size:42px}.unit{font-size:44px}body{font-size:21px}.section{padding:20px 16px}}
+.opt{background:#f4fbf5;border:2px solid #cfe6d4;border-radius:12px;padding:10px 16px;cursor:pointer;text-align:left;font-size:23px;font-family:inherit;color:#17301b}
+.opt b{color:#0b6e2f}
+.opt.sel{background:#d9f2df;border-color:#0b6e2f;font-weight:700}
+.opt.right{background:#c9f0d2;border-color:#0b6e2f}
+.opt.wrong{background:#fdecea;border-color:#d9534f}
+.chip{display:inline-block;background:#fff7e8;border:2px solid #f0b429;border-radius:999px;padding:2px 16px;margin:2px 3px;cursor:pointer;font-weight:800;font-size:23px;font-family:inherit;color:#17301b}
+.chip.sel{background:#ffe1a1;border-color:#c47f00}
+.chip.right{background:#c9f0d2;border-color:#0b6e2f}
+.chip.wrong{background:#fdecea;border-color:#d9534f}
+.checkbtn{background:#0b6e2f;color:#fff;border:0;border-radius:999px;padding:14px 36px;font-size:24px;font-weight:900;cursor:pointer;margin-top:14px}
+.checkbtn:disabled{background:#9db8a4;cursor:default}
+.score{font-weight:900;color:#0b6e2f;font-size:26px;margin-left:14px}
+.expl{display:none;margin:8px 0 8px 46px;padding:10px 16px;border-radius:10px;font-size:21px}
+.expl.ok{background:#e7f7ea;border-left:5px solid #19a24b}
+.expl.bad{background:#fdecea;border-left:5px solid #d9534f}
+.qrwrap{display:flex;align-items:center;gap:18px;background:#fff;border:2px dashed #19a24b;border-radius:16px;padding:12px 20px;margin:26px 0 0;width:fit-content}
+.qrwrap svg{width:132px;height:132px}
+.qrcap{font-weight:900;color:#0b6e2f;font-size:26px}
+.totalbar{position:sticky;bottom:0;background:#0b6e2f;color:#fff;text-align:center;font-size:28px;font-weight:900;padding:14px;z-index:50}
+footer{text-align:center;padding:26px 14px 44px;font-weight:700;color:#0b6e2f;font-size:21px}
+input:disabled{background:#eef3ee;color:#555}
+body.student .qrwrap,body.student .checkbtn,body.student .score,body.student .expl,body.student .totalbar{display:none!important}
+</style></head><body>
+<header class="hero"><div class="hero-in"><div class="unit">R1</div><div>
+<h1>Review 1</h1><p class="sub">Units 1 and 2 — Thinking and learning</p>
+<p class="meta">Destination C1 · Grammar &amp; Vocabulary · Total: <b>50 marks</b></p>
+</div></div></header>
+<nav class="toc"><a href="#sec-A">A · Word formation</a><a href="#sec-B">B · Transformations</a><a href="#sec-C">C · Idioms</a><a href="#sec-D">D · Phrasal verbs</a><a href="#sec-E">E · Choose the answer</a></nav>
+<main id="main"></main>
+<div class="totalbar" id="totalbar">Total: 0 / 50</div>
+<footer>✍️ Created by Mrs. Thanh Giang — Giáo viên tiếng Anh, Trường THPT Chuyên Thoại Ngọc Hầu, tỉnh An Giang</footer>
+<script>
+"use strict";
+const student=new URLSearchParams(location.search).get("mode")==="student";
+if(student)document.body.classList.add("student");
+const norm=s=>s.toLowerCase().replace(/[’‘]/g,"'").replace(/[^a-z0-9' ]/g," ").replace(/\s+/g," ").trim();
+const esc=s=>s.replace(/&/g,"&amp;").replace(/</g,"&lt;");
+
+/* ---------- A: word formation (10 x 1) ---------- */
+const A=[
+ {cap:"EXPLAIN",ans:["explanation"],vn:"explanation (n) = lời giải thích. Sau mạo từ “a clear” cần danh từ."},
+ {cap:"DEFINE",ans:["definition"],vn:"definition (n) = định nghĩa. “a precise definition of…” = một định nghĩa chính xác về…"},
+ {cap:"ASSUME",ans:["assumption"],vn:"assumption (n) = giả định. “the common assumption that…” = giả định phổ biến rằng…"},
+ {cap:"LOGIC",ans:["illogical"],vn:"illogical (adj) = không hợp lý, phi logic (tiền tố phủ định il-)."},
+ {cap:"REASON",ans:["reasoning"],vn:"reasoning (n) = cách lập luận, suy luận. “her reasoning was clear” = lập luận của cô ấy rõ ràng."},
+ {cap:"THINK",ans:["thinker"],vn:"thinker (n) = người suy nghĩ. “a careful thinker” = một người suy nghĩ cẩn trọng."},
+ {cap:"CONFUSE",ans:["confusion"],vn:"confusion (n) = sự bối rối, nhầm lẫn. “cause confusion” = gây bối rối."},
+ {cap:"CONCEIVE",ans:["inconceivable"],vn:"inconceivable (adj) = không thể tưởng tượng nổi. “it seemed inconceivable that…”"},
+ {cap:"DOUBT",ans:["doubtful"],vn:"doubtful (adj) = còn nghi ngờ, chưa tin chắc. “remain doubtful about…”"},
+ {cap:"SENSE",ans:["sensible"],vn:"sensible (adj) = hợp lý, khôn ngoan. Chú ý: sensitive = nhạy cảm (khác nghĩa)."}
+];
+const passageA=[
+ "When scientists study the mind, they look for a clear "," of how memory works, yet a precise "," of intelligence is much harder to agree on. Many people accept the common "," that a high test score proves a sharp brain, but that idea may actually be "," , because a single score measures only a narrow range of skills. In one classroom study, a teacher's "," was clear: she weighed the evidence before drawing any conclusion, exactly as a careful "," should. Mixed messages from social media, however, often cause "," among learners. A century ago it would have seemed "," that a small phone could answer almost any question in seconds. Even today we may remain "," about bold claims made online, so the most practical and "," approach is to test ideas against reliable evidence before believing them."
+];
+
+/* ---------- B: transformations (8 x 2) ---------- */
+const B=[
+ {n:11,kw:"account",orig:"You must consider the cost before you decide.",start:"You must take",pat:/^(the )?cost into account( before you decide)?$/,key:"the cost into account before you decide",vn:"take something into account = cân nhắc, tính đến điều gì."},
+ {n:12,kw:"come",orig:"She suddenly thought of a brilliant solution.",start:"She suddenly came",pat:/^up with a brilliant solution$/,key:"up with a brilliant solution",vn:"come up with = nghĩ ra (ý tưởng, giải pháp)."},
+ {n:13,kw:"impression",orig:"I wrongly thought that he was an experienced teacher.",start:"I was under",pat:/^the impression( that)? he was an experienced teacher$/,key:"the impression that he was an experienced teacher",vn:"be under the impression that… = tưởng (nhầm) rằng…"},
+ {n:14,kw:"mind",orig:"Remember that the library closes soon.",start:"Bear in",pat:/^mind( that)? the library closes soon$/,key:"mind that the library closes soon",vn:"bear in mind that… = ghi nhớ rằng… (keep in mind cũng đúng)."},
+ {n:15,kw:"belief",orig:"He strongly believes that daily practice improves memory.",start:"It is his firm",pat:/^belief( that)? daily practice improves memory$/,key:"belief that daily practice improves memory",vn:"It is his firm belief that… = Anh ấy tin chắc rằng…"},
+ {n:16,kw:"question",orig:"Nobody can doubt her honesty.",start:"Her honesty is beyond",pat:/^(all )?question$/,key:"question",vn:"beyond question = không thể nghi ngờ, chắc chắn đúng."},
+ {n:17,kw:"senses",orig:"After fainting, he slowly became conscious again.",start:"After fainting, he slowly came to",pat:/^his senses$/,key:"his senses",vn:"come to one's senses = tỉnh lại (sau khi ngất); cũng nghĩa là tỉnh ngộ."},
+ {n:18,kw:"misapprehension",orig:"I mistakenly thought the exam was on Friday.",start:"I was under the",pat:/^misapprehension( that)? the exam was on friday$/,key:"misapprehension that the exam was on Friday",vn:"be under the misapprehension that… = hiểu nhầm / tưởng nhầm rằng…"}
+];
+
+/* ---------- C: idioms, one word (8 x 1) ---------- */
+const C=[
+ {n:19,pre:"In an emergency, it is important to keep your ",post:" about you and stay calm.",ans:["wits"],vn:"keep your wits about you = giữ bình tĩnh, tỉnh táo."},
+ {n:20,pre:"He is so lost in tiny details that he cannot see the ",post:" for the trees.",ans:["wood"],vn:"can't see the wood for the trees = mải chi tiết mà không thấy bức tranh tổng thể."},
+ {n:21,pre:"Her name rings a ",post:" — I think we met at a conference last year.",ans:["bell"],vn:"ring a bell = nghe quen quen, gợi nhớ điều gì."},
+ {n:22,pre:"Do not let a little success go to your ",post:"; stay humble and keep working.",ans:["head"],vn:"go to your head = làm ai tự mãn, kiêu ngạo."},
+ {n:23,pre:"The managers kept us in the ",post:" about the changes until the last minute.",ans:["dark"],vn:"keep somebody in the dark = giấu, không cho ai biết thông tin."},
+ {n:24,pre:"That constant noise is enough to drive anyone round the ",post:".",ans:["bend"],vn:"drive somebody round the bend = làm ai phát điên, bực bội tột độ."},
+ {n:25,pre:"Without any evidence, your argument has not got a ",post:" to stand on.",ans:["leg"],vn:"not have a leg to stand on = không có căn cứ nào để bảo vệ lập luận."},
+ {n:26,pre:"She is very quick on the ",post:" and understands new ideas immediately.",ans:["uptake"],vn:"quick on the uptake = nhanh nhạy, hiểu nhanh."}
+];
+
+/* ---------- D: circle the correct phrasal word (8 x 1) ---------- */
+const D=[
+ {n:27,pre:"Detectives slowly pieced ",post:" what had happened from the few clues they had.",opts:["apart","together","over"],key:1,vn:"piece together = ghép các mảnh thông tin lại để hiểu toàn bộ sự việc."},
+ {n:28,pre:"The lecture was so dense that I could hardly take it all ",post:".",opts:["up","in","off"],key:1,vn:"take in = tiếp thu, hiểu (thông tin)."},
+ {n:29,pre:"You will need to think ",post:" a convincing excuse for missing the meeting.",opts:["through","out","up"],key:2,vn:"think up = nghĩ ra, bịa ra (lý do, cái cớ)."},
+ {n:30,pre:"Let's go ",post:" your essay together and check the main points.",opts:["off","over","away"],key:1,vn:"go over = xem lại, rà soát kỹ."},
+ {n:31,pre:"Can anyone come ",post:" with a better title for the project?",opts:["up","down","round"],key:0,vn:"come up with = nghĩ ra (ý tưởng)."},
+ {n:32,pre:"It is time to face up ",post:" the fact that the plan is not working.",opts:["at","with","to"],key:2,vn:"face up to = đối mặt, chấp nhận sự thật khó khăn."},
+ {n:33,pre:"I cannot figure ",post:" why the answer is different from mine.",opts:["out","up","over"],key:0,vn:"figure out = tìm ra, hiểu ra điều gì."},
+ {n:34,pre:"He swotted ",post:" on grammar the night before the test.",opts:["down","in","up"],key:2,vn:"swot up (on something) = ôn luyện cấp tốc, học nhồi trước kỳ thi."}
+];
+
+/* ---------- E: choose the correct answer (8 x 1) ---------- */
+const E=[
+ {n:35,q:"She has a remarkable ______ for languages and picks up new words almost effortlessly.",opts:["attitude","aptitude","altitude","amplitude"],key:1,vn:"aptitude for = năng khiếu, khả năng thiên bẩm về điều gì."},
+ {n:36,q:"I ______ this essay since nine o'clock and I still have not finished it.",opts:["write","am writing","have been writing","writes"],key:2,vn:"since + mốc thời gian → hiện tại hoàn thành tiếp diễn: have been writing."},
+ {n:37,q:"Before deciding, take time to ______ the consequences of each option.",opts:["ponder","wander","squander","render"],key:0,vn:"ponder = cân nhắc, suy ngẫm kỹ (ponder the consequences)."},
+ {n:38,q:"I ______ what you mean now; the example makes it much clearer.",opts:["am seeing","see","sees","seeing"],key:1,vn:"see = hiểu là động từ trạng thái → hiện tại đơn: I see."},
+ {n:39,q:"He has a ______ memory and can recall whole pages after reading them once.",opts:["photogenic","photocopy","photosensitive","photographic"],key:3,vn:"photographic memory = trí nhớ siêu phàm, nhớ như chụp ảnh."},
+ {n:40,q:"This is the first time I ______ a presentation in front of such a large audience.",opts:["give","am giving","gives","have given"],key:3,vn:"This is the first time + hiện tại hoàn thành: have given."},
+ {n:41,q:"Instead of revising steadily, he ______ all night and felt exhausted in the exam.",opts:["crammed","grazed","dozed","lingered"],key:0,vn:"cram = học nhồi, ôn cấp tốc trước kỳ thi."},
+ {n:42,q:"He ______ his keys! That is the third time this week.",opts:["always loses","lose always","is always losing","always is losing"],key:2,vn:"is always + V-ing = phàn nàn về thói quen gây khó chịu: is always losing."}
+];
+
+const QR={A:`<svg width="180" height="180" class="segno"><path transform="scale(4)" class="qrline" stroke="#0b6e2f" d="M4 4.5h7m1 0h1m1 0h1m2 0h1m3 0h3m1 0h1m3 0h2m3 0h7m-37 1h1m5 0h1m1 0h1m1 0h1m1 0h1m2 0h1m4 0h1m1 0h1m1 0h1m3 0h1m1 0h1m5 0h1m-37 1h1m1 0h3m1 0h1m1 0h2m1 0h1m2 0h1m5 0h4m1 0h2m3 0h1m1 0h3m1 0h1m-37 1h1m1 0h3m1 0h1m3 0h1m1 0h1m1 0h2m1 0h1m1 0h3m1 0h1m1 0h4m1 0h1m1 0h3m1 0h1m-37 1h1m1 0h3m1 0h1m1 0h1m1 0h1m3 0h1m1 0h2m1 0h1m1 0h1m6 0h1m1 0h1m1 0h3m1 0h1m-37 1h1m5 0h1m2 0h3m1 0h1m1 0h1m1 0h2m4 0h1m2 0h1m1 0h1m1 0h1m5 0h1m-37 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-28 1h1m1 0h4m1 0h1m2 0h1m4 0h5m-29 1h1m2 0h6m1 0h3m2 0h2m1 0h2m2 0h3m1 0h1m1 0h2m2 0h1m1 0h3m-33 1h2m1 0h2m2 0h1m2 0h1m5 0h4m2 0h2m3 0h2m1 0h2m-32 1h1m1 0h2m1 0h1m1 0h1m6 0h1m1 0h2m1 0h1m1 0h4m2 0h2m1 0h1m1 0h1m-37 1h6m4 0h3m2 0h1m1 0h1m4 0h2m2 0h1m2 0h1m2 0h1m1 0h3m-36 1h1m2 0h1m1 0h4m1 0h1m2 0h1m1 0h1m2 0h2m2 0h2m1 0h1m1 0h1m1 0h2m4 0h1m-37 1h2m3 0h1m1 0h1m1 0h3m2 0h4m4 0h2m1 0h5m2 0h2m-34 1h2m2 0h4m1 0h1m1 0h1m2 0h2m1 0h1m1 0h2m1 0h1m2 0h3m1 0h2m1 0h5m-37 1h5m2 0h1m1 0h1m1 0h1m1 0h1m2 0h4m3 0h1m4 0h4m1 0h4m-37 1h1m2 0h1m2 0h1m1 0h3m5 0h2m1 0h2m1 0h6m2 0h1m3 0h1m-35 1h1m3 0h1m2 0h2m1 0h1m5 0h3m6 0h3m3 0h1m2 0h1m-35 1h2m2 0h1m1 0h2m1 0h2m3 0h2m1 0h1m1 0h1m1 0h1m1 0h3m1 0h1m2 0h2m2 0h1m1 0h1m-37 1h1m1 0h2m1 0h1m3 0h6m3 0h3m1 0h1m2 0h1m1 0h2m1 0h1m1 0h1m3 0h1m-37 1h4m1 0h2m3 0h1m1 0h2m1 0h3m1 0h1m4 0h1m1 0h1m1 0h6m-34 1h5m2 0h3m2 0h1m1 0h2m2 0h3m1 0h2m1 0h1m1 0h1m1 0h1m2 0h1m1 0h1m-33 1h1m1 0h4m1 0h3m1 0h1m1 0h1m1 0h2m4 0h2m2 0h2m1 0h2m1 0h1m1 0h2m-36 1h4m4 0h1m1 0h1m5 0h1m1 0h2m5 0h1m1 0h1m2 0h5m-35 1h1m1 0h1m1 0h2m1 0h1m1 0h2m1 0h1m1 0h4m1 0h1m3 0h1m4 0h2m-31 1h3m1 0h1m2 0h1m2 0h1m2 0h1m2 0h2m1 0h1m3 0h1m1 0h1m1 0h1m1 0h1m2 0h3m-35 1h2m1 0h1m2 0h2m1 0h4m1 0h1m1 0h1m1 0h3m1 0h1m2 0h3m1 0h2m3 0h3m-37 1h1m1 0h1m6 0h1m3 0h1m1 0h1m6 0h1m3 0h2m2 0h5m-35 1h1m1 0h1m1 0h1m1 0h2m1 0h3m1 0h1m2 0h1m2 0h2m2 0h3m2 0h5m1 0h2m-28 1h1m3 0h4m2 0h3m1 0h1m1 0h1m3 0h1m3 0h1m1 0h2m-36 1h7m1 0h2m2 0h1m2 0h1m3 0h1m1 0h1m1 0h2m1 0h1m1 0h1m1 0h1m1 0h1m3 0h1m-37 1h1m5 0h1m1 0h1m1 0h3m1 0h1m2 0h4m1 0h1m1 0h2m1 0h2m3 0h1m2 0h1m-36 1h1m1 0h3m1 0h1m1 0h4m1 0h3m7 0h1m2 0h7m2 0h1m-36 1h1m1 0h3m1 0h1m1 0h1m2 0h2m1 0h1m1 0h8m1 0h1m1 0h1m1 0h2m3 0h1m1 0h1m-37 1h1m1 0h3m1 0h1m5 0h5m5 0h4m3 0h1m2 0h3m1 0h1m-37 1h1m5 0h1m3 0h1m1 0h3m1 0h4m2 0h2m5 0h2m1 0h5m-37 1h7m1 0h1m6 0h2m2 0h2m2 0h2m2 0h2m1 0h2m1 0h1m2 0h1"/></svg>`,B:`<svg width="180" height="180" class="segno"><path transform="scale(4)" class="qrline" stroke="#0b6e2f" d="M4 4.5h7m1 0h1m2 0h1m1 0h7m1 0h1m3 0h2m3 0h7m-37 1h1m5 0h1m1 0h1m1 0h3m3 0h1m3 0h1m1 0h1m1 0h1m3 0h1m1 0h1m5 0h1m-37 1h1m1 0h3m1 0h1m1 0h2m1 0h1m2 0h3m3 0h4m1 0h2m3 0h1m1 0h3m1 0h1m-37 1h1m1 0h3m1 0h1m3 0h3m1 0h2m1 0h1m1 0h3m1 0h1m1 0h4m1 0h1m1 0h3m1 0h1m-37 1h1m1 0h3m1 0h1m1 0h3m2 0h2m1 0h2m1 0h1m1 0h1m6 0h1m1 0h1m1 0h3m1 0h1m-37 1h1m5 0h1m2 0h3m2 0h2m1 0h2m4 0h1m2 0h1m1 0h1m1 0h1m5 0h1m-37 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-28 1h4m1 0h1m1 0h1m2 0h1m4 0h5m-29 1h1m2 0h6m1 0h3m1 0h3m1 0h2m2 0h3m1 0h1m1 0h2m2 0h1m1 0h3m-36 1h2m1 0h2m2 0h1m2 0h2m1 0h1m5 0h4m2 0h2m3 0h2m1 0h2m-33 1h2m1 0h4m1 0h2m5 0h1m1 0h2m1 0h1m1 0h4m2 0h2m1 0h1m1 0h1m-37 1h6m4 0h1m4 0h1m1 0h1m4 0h2m2 0h1m2 0h1m2 0h1m1 0h3m-36 1h2m1 0h1m1 0h1m1 0h2m1 0h1m2 0h1m1 0h1m2 0h2m2 0h2m1 0h1m1 0h1m1 0h2m4 0h1m-36 1h1m3 0h1m1 0h1m2 0h2m1 0h5m4 0h2m1 0h5m2 0h2m-29 1h3m2 0h2m3 0h1m1 0h1m1 0h2m1 0h1m2 0h3m1 0h2m1 0h5m-37 1h1m1 0h4m1 0h1m3 0h1m1 0h2m1 0h4m3 0h1m4 0h4m1 0h4m-37 1h2m1 0h2m1 0h1m2 0h1m3 0h1m2 0h2m1 0h2m1 0h6m2 0h1m3 0h1m-35 1h6m1 0h1m2 0h3m1 0h1m1 0h3m6 0h3m3 0h1m2 0h1m-35 1h3m1 0h1m1 0h1m1 0h3m3 0h2m1 0h1m1 0h3m1 0h3m1 0h1m2 0h2m2 0h1m1 0h1m-37 1h1m2 0h1m1 0h1m1 0h5m1 0h2m3 0h1m1 0h1m1 0h1m2 0h1m1 0h2m1 0h1m1 0h1m3 0h1m-37 1h4m1 0h2m3 0h4m1 0h3m1 0h1m4 0h1m1 0h1m1 0h6m-33 1h4m2 0h2m3 0h1m1 0h2m2 0h3m1 0h2m1 0h1m1 0h1m1 0h1m2 0h1m1 0h1m-33 1h1m2 0h3m3 0h1m1 0h1m1 0h1m1 0h2m4 0h2m2 0h2m1 0h2m1 0h1m1 0h2m-37 1h1m1 0h4m3 0h3m5 0h1m1 0h2m5 0h1m1 0h1m2 0h5m-36 1h2m1 0h1m2 0h1m2 0h1m1 0h8m1 0h1m3 0h1m4 0h2m-31 1h1m1 0h1m1 0h1m5 0h4m2 0h2m1 0h1m3 0h1m1 0h1m1 0h1m1 0h1m2 0h3m-35 1h2m1 0h1m2 0h1m1 0h5m1 0h1m1 0h1m1 0h3m1 0h1m2 0h3m1 0h2m3 0h3m-37 1h1m1 0h2m3 0h1m1 0h1m2 0h2m1 0h1m6 0h1m3 0h2m2 0h5m-35 1h1m3 0h1m1 0h1m2 0h2m2 0h1m2 0h1m2 0h2m2 0h3m2 0h5m1 0h2m-28 1h1m3 0h4m2 0h3m1 0h1m1 0h1m3 0h1m3 0h1m1 0h2m-36 1h7m1 0h3m1 0h1m1 0h2m3 0h1m1 0h1m1 0h2m1 0h1m1 0h1m1 0h1m1 0h1m3 0h1m-37 1h1m5 0h1m1 0h2m1 0h2m1 0h1m2 0h4m1 0h1m1 0h2m1 0h2m3 0h1m2 0h1m-36 1h1m1 0h3m1 0h1m1 0h1m1 0h2m2 0h2m7 0h1m2 0h7m2 0h1m-36 1h1m1 0h3m1 0h1m1 0h1m2 0h2m1 0h1m1 0h8m1 0h1m1 0h1m1 0h2m3 0h1m1 0h1m-37 1h1m1 0h3m1 0h1m4 0h1m1 0h4m5 0h4m3 0h1m2 0h3m1 0h1m-37 1h1m5 0h1m3 0h1m2 0h2m1 0h4m2 0h2m5 0h2m1 0h5m-37 1h7m1 0h1m6 0h2m2 0h2m2 0h2m2 0h2m1 0h2m1 0h1m2 0h1"/></svg>`,C:`<svg width="180" height="180" class="segno"><path transform="scale(4)" class="qrline" stroke="#0b6e2f" d="M4 4.5h7m9 0h1m1 0h1m1 0h4m4 0h1m1 0h7m-37 1h1m5 0h1m2 0h2m2 0h2m4 0h1m1 0h2m1 0h5m1 0h1m5 0h1m-37 1h1m1 0h3m1 0h1m1 0h3m1 0h5m2 0h3m1 0h1m2 0h1m1 0h1m1 0h1m1 0h3m1 0h1m-37 1h1m1 0h3m1 0h1m1 0h2m1 0h2m2 0h3m1 0h1m2 0h2m1 0h1m4 0h1m1 0h3m1 0h1m-37 1h1m1 0h3m1 0h1m1 0h4m4 0h1m2 0h3m1 0h1m2 0h1m1 0h1m1 0h1m1 0h3m1 0h1m-37 1h1m5 0h1m1 0h3m2 0h2m1 0h1m1 0h1m2 0h2m3 0h2m2 0h1m5 0h1m-37 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-29 1h1m2 0h2m2 0h2m3 0h2m2 0h1m3 0h1m-29 1h1m1 0h5m4 0h2m2 0h1m2 0h1m4 0h4m3 0h5m-32 1h1m4 0h4m2 0h3m6 0h1m4 0h1m2 0h1m1 0h1m1 0h1m-34 1h1m1 0h4m1 0h1m1 0h2m1 0h1m2 0h2m2 0h1m3 0h1m1 0h3m1 0h1m2 0h3m-37 1h2m1 0h1m5 0h1m6 0h1m4 0h1m4 0h3m3 0h2m2 0h1m-32 1h2m2 0h2m2 0h1m3 0h1m4 0h1m1 0h2m3 0h2m1 0h1m1 0h3m-35 1h2m1 0h1m2 0h1m1 0h2m1 0h1m2 0h2m1 0h5m4 0h2m1 0h1m-28 1h3m2 0h1m1 0h1m3 0h3m2 0h1m5 0h8m1 0h2m-37 1h2m5 0h2m1 0h2m2 0h2m1 0h7m2 0h2m1 0h4m2 0h2m-36 1h6m3 0h2m2 0h1m1 0h1m2 0h1m2 0h1m1 0h2m1 0h1m1 0h2m1 0h1m1 0h2m-36 1h1m4 0h1m3 0h4m1 0h2m2 0h1m2 0h3m1 0h2m1 0h2m1 0h1m1 0h1m1 0h1m-36 1h1m1 0h2m1 0h2m2 0h1m1 0h1m1 0h1m1 0h2m3 0h3m1 0h1m1 0h5m1 0h1m2 0h2m-37 1h3m2 0h1m1 0h1m2 0h3m2 0h1m2 0h2m1 0h2m3 0h1m1 0h1m1 0h2m1 0h1m2 0h1m-37 1h1m1 0h6m3 0h2m2 0h1m1 0h1m4 0h1m1 0h3m2 0h2m1 0h3m-35 1h2m2 0h1m2 0h1m1 0h2m1 0h2m2 0h1m1 0h2m1 0h1m1 0h1m1 0h2m1 0h2m3 0h1m-30 1h5m1 0h1m4 0h1m2 0h1m1 0h1m3 0h1m1 0h8m2 0h1m-37 1h1m1 0h1m7 0h1m3 0h3m2 0h5m2 0h2m1 0h1m1 0h2m-31 1h2m2 0h2m2 0h1m1 0h4m2 0h2m2 0h5m1 0h1m1 0h3m1 0h2m-36 1h2m1 0h3m1 0h4m4 0h3m2 0h2m1 0h1m2 0h1m2 0h1m1 0h1m2 0h1m-35 1h1m2 0h2m1 0h1m1 0h2m1 0h1m1 0h2m3 0h1m1 0h1m5 0h6m3 0h2m-37 1h1m2 0h2m5 0h5m1 0h1m3 0h2m6 0h1m1 0h2m-32 1h1m1 0h1m1 0h3m1 0h3m2 0h2m1 0h2m1 0h1m4 0h3m1 0h5m1 0h1m-27 1h7m1 0h6m1 0h2m2 0h2m3 0h2m-34 1h7m4 0h2m2 0h3m2 0h3m1 0h2m2 0h1m1 0h1m1 0h1m1 0h3m-37 1h1m5 0h1m1 0h1m1 0h3m1 0h2m1 0h2m2 0h2m1 0h1m1 0h1m1 0h1m3 0h2m1 0h1m-36 1h1m1 0h3m1 0h1m1 0h5m2 0h2m2 0h1m2 0h2m1 0h8m1 0h2m-36 1h1m1 0h3m1 0h1m1 0h3m1 0h1m2 0h1m1 0h3m3 0h1m1 0h2m1 0h3m1 0h2m2 0h1m-37 1h1m1 0h3m1 0h1m1 0h1m4 0h1m1 0h3m2 0h1m1 0h1m1 0h3m6 0h4m-37 1h1m5 0h1m2 0h1m1 0h5m2 0h2m1 0h1m5 0h2m1 0h1m1 0h1m3 0h1m-37 1h7m1 0h1m1 0h1m2 0h3m1 0h1m4 0h1m1 0h4m1 0h2m1 0h5"/></svg>`,D:`<svg width="180" height="180" class="segno"><path transform="scale(4)" class="qrline" stroke="#0b6e2f" d="M4 4.5h7m1 0h1m1 0h1m2 0h2m2 0h3m1 0h1m3 0h2m3 0h7m-37 1h1m5 0h1m1 0h1m1 0h1m1 0h1m2 0h1m4 0h1m1 0h1m1 0h1m3 0h1m1 0h1m5 0h1m-37 1h1m1 0h3m1 0h1m1 0h2m1 0h1m2 0h1m5 0h4m1 0h2m3 0h1m1 0h3m1 0h1m-37 1h1m1 0h3m1 0h1m3 0h3m1 0h1m2 0h1m1 0h3m1 0h1m1 0h4m1 0h1m1 0h3m1 0h1m-37 1h1m1 0h3m1 0h1m1 0h3m3 0h1m1 0h2m1 0h1m1 0h1m6 0h1m1 0h1m1 0h3m1 0h1m-37 1h1m5 0h1m3 0h2m3 0h1m1 0h2m4 0h1m2 0h1m1 0h1m1 0h1m5 0h1m-37 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-26 1h2m1 0h1m1 0h1m2 0h1m4 0h5m-29 1h1m2 0h6m2 0h2m2 0h2m1 0h2m2 0h3m1 0h1m1 0h2m2 0h1m1 0h3m-33 1h1m3 0h1m1 0h3m7 0h4m2 0h2m3 0h2m1 0h2m-34 1h1m1 0h1m1 0h1m2 0h1m2 0h1m5 0h1m1 0h2m1 0h1m1 0h4m2 0h2m1 0h1m1 0h1m-37 1h2m1 0h3m1 0h1m2 0h3m2 0h1m1 0h1m4 0h2m2 0h1m2 0h1m2 0h1m1 0h3m-36 1h2m1 0h1m1 0h1m1 0h2m4 0h1m1 0h1m2 0h2m2 0h2m1 0h1m1 0h1m1 0h2m4 0h1m-37 1h2m3 0h1m1 0h1m1 0h3m2 0h4m4 0h2m1 0h5m2 0h2m-34 1h2m2 0h1m1 0h2m3 0h1m1 0h1m1 0h1m1 0h1m1 0h2m1 0h1m2 0h3m1 0h2m1 0h5m-37 1h6m1 0h1m3 0h1m4 0h4m3 0h1m4 0h4m1 0h4m-34 1h1m1 0h2m2 0h2m1 0h1m3 0h2m1 0h2m1 0h6m2 0h1m3 0h1m-35 1h1m1 0h1m1 0h2m5 0h2m3 0h3m6 0h3m3 0h1m2 0h1m-35 1h2m1 0h2m1 0h2m1 0h2m1 0h1m1 0h2m1 0h1m1 0h3m1 0h3m1 0h1m2 0h2m2 0h1m1 0h1m-37 1h1m4 0h1m3 0h3m1 0h2m3 0h2m2 0h1m2 0h1m1 0h2m1 0h1m1 0h1m3 0h1m-37 1h4m1 0h3m2 0h1m1 0h2m1 0h3m1 0h1m4 0h1m1 0h1m1 0h6m-33 1h4m2 0h3m2 0h1m1 0h2m2 0h3m1 0h2m1 0h1m1 0h1m1 0h1m2 0h1m1 0h1m-35 1h1m1 0h1m1 0h1m1 0h2m1 0h3m1 0h1m1 0h1m1 0h2m4 0h2m2 0h2m1 0h2m1 0h1m1 0h2m-35 1h2m1 0h1m3 0h1m1 0h1m1 0h1m3 0h1m1 0h2m5 0h1m1 0h1m2 0h5m-35 1h1m4 0h1m1 0h2m1 0h1m1 0h6m1 0h1m3 0h1m4 0h2m-31 1h5m2 0h1m4 0h2m2 0h2m1 0h1m3 0h1m1 0h1m1 0h1m1 0h1m2 0h3m-35 1h3m3 0h6m2 0h1m1 0h1m1 0h3m1 0h1m2 0h3m1 0h2m3 0h3m-37 1h1m1 0h2m4 0h2m2 0h2m1 0h1m6 0h1m3 0h2m2 0h5m-35 1h1m1 0h1m1 0h1m1 0h1m2 0h3m1 0h1m2 0h1m2 0h2m2 0h3m2 0h5m1 0h2m-28 1h2m2 0h1m1 0h2m2 0h3m1 0h1m1 0h1m3 0h1m3 0h1m1 0h2m-36 1h7m1 0h1m1 0h1m1 0h1m1 0h2m3 0h1m1 0h1m1 0h2m1 0h1m1 0h1m1 0h1m1 0h1m3 0h1m-37 1h1m5 0h1m1 0h5m1 0h1m2 0h4m1 0h1m1 0h2m1 0h2m3 0h1m2 0h1m-36 1h1m1 0h3m1 0h1m1 0h1m2 0h1m3 0h1m7 0h1m2 0h7m2 0h1m-36 1h1m1 0h3m1 0h1m1 0h1m2 0h2m1 0h1m1 0h8m1 0h1m1 0h1m1 0h2m3 0h1m1 0h1m-37 1h1m1 0h3m1 0h1m4 0h6m5 0h4m3 0h1m2 0h3m1 0h1m-37 1h1m5 0h1m3 0h2m1 0h2m1 0h4m2 0h2m5 0h2m1 0h5m-37 1h7m1 0h1m2 0h1m3 0h2m2 0h2m2 0h2m2 0h2m1 0h2m1 0h1m2 0h1"/></svg>`,E:`<svg width="180" height="180" class="segno"><path transform="scale(4)" class="qrline" stroke="#0b6e2f" d="M4 4.5h7m1 0h1m4 0h7m1 0h1m3 0h2m3 0h7m-37 1h1m5 0h1m1 0h1m1 0h2m4 0h1m3 0h1m1 0h1m1 0h1m3 0h1m1 0h1m5 0h1m-37 1h1m1 0h3m1 0h1m1 0h2m2 0h1m1 0h1m1 0h1m3 0h4m1 0h2m3 0h1m1 0h3m1 0h1m-37 1h1m1 0h3m1 0h1m3 0h3m1 0h2m1 0h1m1 0h3m1 0h1m1 0h4m1 0h1m1 0h3m1 0h1m-37 1h1m1 0h3m1 0h1m1 0h3m2 0h2m1 0h2m1 0h1m1 0h1m6 0h1m1 0h1m1 0h3m1 0h1m-37 1h1m5 0h1m2 0h1m1 0h1m1 0h1m1 0h1m1 0h2m4 0h1m2 0h1m1 0h1m1 0h1m5 0h1m-37 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-27 1h5m1 0h1m2 0h1m4 0h5m-29 1h1m2 0h6m2 0h6m1 0h2m2 0h3m1 0h1m1 0h2m2 0h1m1 0h3m-36 1h1m2 0h2m4 0h2m2 0h1m5 0h4m2 0h2m3 0h2m1 0h2m-34 1h3m1 0h1m2 0h1m1 0h2m5 0h1m1 0h2m1 0h1m1 0h4m2 0h2m1 0h1m1 0h1m-37 1h3m1 0h2m1 0h1m2 0h1m1 0h1m2 0h1m1 0h1m4 0h2m2 0h1m2 0h1m2 0h1m1 0h3m-36 1h2m1 0h1m1 0h4m4 0h1m1 0h1m2 0h2m2 0h2m1 0h1m1 0h1m1 0h2m4 0h1m-37 1h2m3 0h1m1 0h1m2 0h2m1 0h5m4 0h2m1 0h5m2 0h2m-34 1h1m3 0h1m1 0h2m1 0h1m1 0h1m3 0h1m1 0h1m1 0h2m1 0h1m2 0h3m1 0h2m1 0h5m-37 1h1m1 0h3m2 0h1m1 0h1m1 0h1m1 0h2m1 0h4m3 0h1m4 0h4m1 0h4m-37 1h1m2 0h1m1 0h2m1 0h1m3 0h2m2 0h2m1 0h2m1 0h6m2 0h1m3 0h1m-35 1h2m2 0h1m2 0h1m2 0h1m1 0h1m3 0h3m6 0h3m3 0h1m2 0h1m-35 1h3m1 0h1m1 0h1m2 0h2m1 0h1m1 0h2m1 0h1m1 0h1m1 0h1m1 0h3m1 0h1m2 0h2m2 0h1m1 0h1m-37 1h1m4 0h1m1 0h1m1 0h6m3 0h2m2 0h1m2 0h1m1 0h2m1 0h1m1 0h1m3 0h1m-37 1h4m1 0h3m2 0h1m1 0h2m1 0h3m1 0h1m4 0h1m1 0h1m1 0h6m-34 1h4m3 0h3m2 0h4m2 0h3m1 0h2m1 0h1m1 0h1m1 0h1m2 0h1m1 0h1m-35 1h1m1 0h1m2 0h3m1 0h1m1 0h1m2 0h2m1 0h2m4 0h2m2 0h2m1 0h2m1 0h1m1 0h2m-35 1h2m1 0h1m3 0h3m1 0h2m2 0h1m1 0h2m5 0h1m1 0h1m2 0h5m-36 1h2m2 0h3m4 0h1m3 0h4m1 0h1m3 0h1m4 0h2m-31 1h6m1 0h1m3 0h1m1 0h2m1 0h2m1 0h1m3 0h1m1 0h1m1 0h1m1 0h1m2 0h3m-35 1h3m3 0h1m1 0h5m1 0h1m1 0h1m1 0h3m1 0h1m2 0h3m1 0h2m3 0h3m-37 1h1m1 0h1m4 0h1m1 0h1m1 0h3m1 0h1m6 0h1m3 0h2m2 0h5m-35 1h1m1 0h1m1 0h1m1 0h1m2 0h2m2 0h1m2 0h1m2 0h2m2 0h3m2 0h5m1 0h2m-28 1h2m2 0h1m1 0h2m2 0h3m1 0h1m1 0h1m3 0h1m3 0h1m1 0h2m-36 1h7m1 0h3m1 0h4m3 0h1m1 0h1m1 0h2m1 0h1m1 0h1m1 0h1m1 0h1m3 0h1m-37 1h1m5 0h1m1 0h2m1 0h3m3 0h4m1 0h1m1 0h2m1 0h2m3 0h1m2 0h1m-36 1h1m1 0h3m1 0h1m1 0h8m7 0h1m2 0h7m2 0h1m-36 1h1m1 0h3m1 0h1m1 0h1m3 0h1m1 0h1m1 0h8m1 0h1m1 0h1m1 0h2m3 0h1m1 0h1m-37 1h1m1 0h3m1 0h1m4 0h6m5 0h4m3 0h1m2 0h3m1 0h1m-37 1h1m5 0h1m3 0h5m1 0h4m2 0h2m5 0h2m1 0h5m-37 1h7m1 0h1m6 0h2m2 0h2m2 0h2m2 0h2m1 0h2m1 0h1m2 0h1"/></svg>`};
+const main=document.getElementById("main");
+const scores={A:null,B:null,C:null,D:null,E:null};
+function updateTotal(){
+  const t=Object.values(scores).reduce((a,v)=>a+(v||0),0);
+  document.getElementById("totalbar").textContent="Total: "+t+" / 50";
+}
+function sectionShell(letter,title,marks,instr,inner){
+  return `<div class="qrwrap">${QR[letter]}<div class="qrcap">📱 QR — Phần ${letter}</div></div>
+  <section class="section" id="sec-${letter}">
+  <h2><span class="tletter">${letter}</span>${title} <small>(${marks} marks)</small></h2>
+  <p class="instr">${instr}</p>${inner}
+  <button class="checkbtn" id="check-${letter}">✔ Check</button><span class="score" id="score-${letter}"></span>
+  </section>`;
+}
+let html="";
+
+/* A */
+let aInner=`<div class="passage"><h3>How do we know what we know?</h3><p>`;
+A.forEach((it,i)=>{
+  aInner+=esc(passageA[i])+`<span class="qnum">${i+1}</span><input class="gap" id="a-${i}" autocomplete="off" aria-label="Gap ${i+1}"> <span class="cap">(${it.cap})</span>`;
+});
+aInner+=esc(passageA[10])+`</p></div>`+A.map((it,i)=>`<div class="expl" id="expl-a-${i}"></div>`).join("");
+html+=sectionShell("A","Word formation",10,
+ "For questions <b>1–10</b>, read the text below. Use the word given in <span class=\"kw\">CAPITALS</span> at the end of each gap to form a word that fits in the gap. <b>(1 mark each)</b>",aInner);
+
+/* B */
+let bInner=B.map((it,i)=>`<div class="q"><p><span class="qnum">${it.n}</span>${esc(it.orig)}</p>
+<p style="margin-left:46px"><span class="kw">${it.kw}</span></p>
+<p style="margin-left:46px">${esc(it.start)} <input class="gap wide" id="b-${i}" autocomplete="off" aria-label="Question ${it.n}"></p>
+<div class="expl" id="expl-b-${i}"></div></div>`).join("");
+html+=sectionShell("B","Sentence transformations",16,
+ "For questions <b>11–18</b>, complete the second sentence so that it has a similar meaning to the first sentence, using the word given. Do not change the word given. <b>(2 marks each)</b>",bInner);
+
+/* C */
+let cInner=C.map((it,i)=>`<div class="q"><p><span class="qnum">${it.n}</span>${esc(it.pre)}<input class="gap" id="c-${i}" autocomplete="off" aria-label="Question ${it.n}">${esc(it.post)}</p>
+<div class="expl" id="expl-c-${i}"></div></div>`).join("");
+html+=sectionShell("C","Idioms",8,
+ "For questions <b>19–26</b>, complete each sentence with <b>one word</b> to form an idiom. <b>(1 mark each)</b>",cInner);
+
+/* D */
+let dInner=D.map((it,i)=>`<div class="q"><p><span class="qnum">${it.n}</span>${esc(it.pre)}`+
+ it.opts.map((o,j)=>`<button type="button" class="chip" data-d="${i}" data-j="${j}"><b>${esc(o)}</b></button>`).join("")+
+ `${esc(it.post)}</p><div class="expl" id="expl-d-${i}"></div></div>`).join("");
+html+=sectionShell("D","Phrasal verbs",8,
+ "For questions <b>27–34</b>, <b>circle</b> the correct word to complete each phrasal verb. <b>(1 mark each)</b>",dInner);
+
+/* E */
+let eInner=E.map((it,i)=>`<div class="q"><p><span class="qnum">${it.n}</span>${esc(it.q)}</p><div class="opts">`+
+ it.opts.map((o,j)=>`<button type="button" class="opt" data-e="${i}" data-j="${j}"><b>${"ABCD"[j]}</b>&nbsp; ${esc(o)}</button>`).join("")+
+ `</div><div class="expl" id="expl-e-${i}"></div></div>`).join("");
+html+=sectionShell("E","Choose the correct answer",8,
+ "For questions <b>35–42</b>, choose the correct answer <b>A, B, C or D</b>. <b>(1 mark each)</b>",eInner);
+
+main.innerHTML=html;
+
+/* selection state */
+const selD={},selE={},locked={};
+document.querySelectorAll("[data-d]").forEach(btn=>btn.addEventListener("click",()=>{
+  if(locked.D)return;const i=btn.dataset.d;selD[i]=+btn.dataset.j;
+  document.querySelectorAll(`[data-d="${i}"]`).forEach(b=>b.classList.toggle("sel",b===btn));
+}));
+document.querySelectorAll("[data-e]").forEach(btn=>btn.addEventListener("click",()=>{
+  if(locked.E)return;const i=btn.dataset.e;selE[i]=+btn.dataset.j;
+  document.querySelectorAll(`[data-e="${i}"]`).forEach(b=>b.classList.toggle("sel",b===btn));
+}));
+
+function finish(letter,score,max){
+  locked[letter]=true;scores[letter]=score;
+  const sec=document.getElementById("sec-"+letter);
+  sec.querySelectorAll("input").forEach(inp=>inp.disabled=true);
+  const btn=document.getElementById("check-"+letter);btn.disabled=true;btn.textContent="✔ Checked";
+  document.getElementById("score-"+letter).textContent="Score: "+score+" / "+max;
+  updateTotal();
+}
+function showExpl(id,ok,text){
+  const el=document.getElementById(id);
+  el.className="expl "+(ok?"ok":"bad");el.style.display="block";
+  el.innerHTML=(ok?"✅ ":"❌ ")+text;
+}
+document.getElementById("check-A").addEventListener("click",()=>{
+  let s=0;A.forEach((it,i)=>{
+    const v=norm(document.getElementById("a-"+i).value);
+    const ok=it.ans.includes(v);if(ok)s++;
+    showExpl("expl-a-"+i,ok,`<b>${i+1}. ${it.ans[0]}</b> — ${it.vn}`);
+  });finish("A",s,10);
+});
+document.getElementById("check-B").addEventListener("click",()=>{
+  let s=0;B.forEach((it,i)=>{
+    const v=norm(document.getElementById("b-"+i).value);
+    const ok=it.pat.test(v);if(ok)s+=2;
+    showExpl("expl-b-"+i,ok,`<b>${it.n}. ${esc(it.start)} ${esc(it.key)}.</b> — ${it.vn}`);
+  });finish("B",s,16);
+});
+document.getElementById("check-C").addEventListener("click",()=>{
+  let s=0;C.forEach((it,i)=>{
+    const v=norm(document.getElementById("c-"+i).value);
+    const ok=it.ans.includes(v);if(ok)s++;
+    showExpl("expl-c-"+i,ok,`<b>${it.n}. ${it.ans[0]}</b> — ${it.vn}`);
+  });finish("C",s,8);
+});
+document.getElementById("check-D").addEventListener("click",()=>{
+  let s=0;D.forEach((it,i)=>{
+    const ok=selD[i]===it.key;if(ok)s++;
+    document.querySelectorAll(`[data-d="${i}"]`).forEach(b=>{
+      const j=+b.dataset.j;
+      if(j===it.key)b.classList.add("right");
+      else if(j===selD[i])b.classList.add("wrong");
+    });
+    showExpl("expl-d-"+i,ok,`<b>${it.n}. ${it.opts[it.key]}</b> — ${it.vn}`);
+  });finish("D",s,8);
+});
+document.getElementById("check-E").addEventListener("click",()=>{
+  let s=0;E.forEach((it,i)=>{
+    const ok=selE[i]===it.key;if(ok)s++;
+    document.querySelectorAll(`[data-e="${i}"]`).forEach(b=>{
+      const j=+b.dataset.j;
+      if(j===it.key)b.classList.add("right");
+      else if(j===selE[i])b.classList.add("wrong");
+    });
+    showExpl("expl-e-"+i,ok,`<b>${it.n}. ${"ABCD"[it.key]} — ${esc(it.opts[it.key])}</b> — ${it.vn}`);
+  });finish("E",s,8);
+});
+</script></body></html>
